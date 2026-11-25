@@ -196,6 +196,15 @@ $modules = [
                 'technologies' => 'MySQL, SQL',
                 'skills' => 'Modélisation, SELECT, INSERT, UPDATE, DELETE',
                 'pdf' => 'docs/atl7sql.pdf'
+            ], 
+            [
+                'atelier' => 'Atelier 1',
+                'name' => 'Mongodb',
+                'description' => 'Base de données permettant de gérer les tâches d’un projet.',
+                'objectives' => 'Créer une structure de données cohérente et effectuer différentes requêtes.',
+                'technologies' => 'MySQL, SQL',
+                'skills' => 'Modélisation, SELECT, INSERT, UPDATE, DELETE',
+                'pdf' => 'docs/rapport.pdf'
             ],
 
         ]
