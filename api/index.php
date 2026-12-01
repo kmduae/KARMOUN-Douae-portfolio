@@ -215,6 +215,17 @@ $modules = [
                 'skills' => 'Modélisation, SELECT, INSERT, UPDATE, DELETE',
                 'pdf' => 'docs/atelier2mongodb.pdf'
             ],
+            [
+                'atelier' => 'Atelier 3',
+                'name' => 'Mongodb',
+                'description' => 'Base de données permettant de gérer les tâches d’un projet.',
+                'objectives' => 'Créer une structure de données cohérente et effectuer différentes requêtes.',
+                'technologies' => 'MySQL, SQL',
+                'skills' => 'Modélisation, SELECT, INSERT, UPDATE, DELETE',
+                'pdf' => 'docs/atl3mongodb.pdf'
+            ],
+
+
 
         ]
     ],
