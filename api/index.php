@@ -225,7 +225,7 @@ $modules = [
                 'pdf' => 'docs/atl3mongodb.pdf'
             ],
                         [
-                'atelier' => 'Atelier ',
+                'atelier' => 'Atelier 4',
                 'name' => 'Mongodb',
                 'description' => 'Base de données permettant de gérer les tâches d’un projet.',
                 'objectives' => 'Créer une structure de données cohérente et effectuer différentes requêtes.',
@@ -233,8 +233,15 @@ $modules = [
                 'skills' => 'Modélisation, SELECT, INSERT, UPDATE, DELETE',
                 'pdf' => 'docs/atl4mongodb.pdf'
             ],
-            
-
+            [
+                'atelier' => 'Atelier 5',
+                'name' => 'Mongodb',
+                'description' => 'Base de données permettant de gérer les tâches d’un projet.',
+                'objectives' => 'Créer une structure de données cohérente et effectuer différentes requêtes.',
+                'technologies' => 'MySQL, SQL',
+                'skills' => 'Modélisation, SELECT, INSERT, UPDATE, DELETE',
+                'pdf' => 'docs/atl5mongodb.pdf'
+            ],
 
 
 
