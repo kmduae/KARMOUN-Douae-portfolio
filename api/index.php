@@ -287,7 +287,7 @@ $modules = [
                 'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
                 'skills' => 'UI Design, JavaScript, responsive design',
                 'pdf' => 'docs/At3Rappel Js Quran-app.pdf'
-            ],
+            ]
         ]
     ],
 
