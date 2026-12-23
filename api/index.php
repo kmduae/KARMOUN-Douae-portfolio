@@ -288,6 +288,16 @@ $modules = [
                 'skills' => 'UI Design, JavaScript, responsive design',
                 'pdf' => 'docs/At3Rappel Js Quran-app.pdf'
             ],
+                [
+                'atelier' => 'Atelier 1',
+                'name' => 'React ',
+                'description' => 'Création d’une interface calendrier moderne et responsive.',
+                'objectives' => 'Afficher les informations dans une interface organisée et interactive.',
+                'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
+                'skills' => 'UI Design, JavaScript, responsive design',
+                'pdf' => 'https://karmoundouae2007.gitlab.io/fruityapp/'
+            ],
+
         ]
     ],
 
