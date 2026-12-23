@@ -263,21 +263,30 @@ $modules = [
         'projects' => [
             [
                 'atelier' => 'Atelier 1',
-                'name' => 'Galerie d’images responsive',
+                'name' => 'Rappel JS',
                 'description' => 'Création d’une galerie d’images moderne adaptée aux différents écrans.',
                 'objectives' => 'Créer une interface responsive avec des interactions JavaScript.',
                 'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
                 'skills' => 'Responsive Design, DOM, événements JavaScript',
-                'pdf' => 'pdf/M204_Atelier_1.pdf'
+                'pdf' => 'docs/At1Rappel JS.pdf'
             ],
             [
                 'atelier' => 'Atelier 2',
-                'name' => 'Application calendrier',
+                'name' => 'Rappel JS',
                 'description' => 'Création d’une interface calendrier moderne et responsive.',
                 'objectives' => 'Afficher les informations dans une interface organisée et interactive.',
                 'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
                 'skills' => 'UI Design, JavaScript, responsive design',
-                'pdf' => 'pdf/M204_Atelier_2.pdf'
+                'pdf' => 'docs/At2Rappel JS.pdf'
+            ],
+               [
+                'atelier' => 'Atelier 3',
+                'name' => 'Rappel JS',
+                'description' => 'Création d’une interface calendrier moderne et responsive.',
+                'objectives' => 'Afficher les informations dans une interface organisée et interactive.',
+                'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
+                'skills' => 'UI Design, JavaScript, responsive design',
+                'pdf' => 'docs/At3Rappel Js Quran-app.pdf'
             ]
         ]
     ],
