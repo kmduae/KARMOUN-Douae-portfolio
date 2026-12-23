@@ -277,7 +277,7 @@ $modules = [
                 'objectives' => 'Afficher les informations dans une interface organisée et interactive.',
                 'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
                 'skills' => 'UI Design, JavaScript, responsive design',
-                'pdf' => 'docs/At2Rappel JS.pdf'
+                'pdf' => 'docs/At2RappelJS.pdf'
             ],
                [
                 'atelier' => 'Atelier 3',
@@ -287,7 +287,7 @@ $modules = [
                 'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
                 'skills' => 'UI Design, JavaScript, responsive design',
                 'pdf' => 'docs/At3Rappel Js Quran-app.pdf'
-            ]
+            ],
         ]
     ],
 
