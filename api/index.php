@@ -297,6 +297,15 @@ $modules = [
                 'skills' => 'UI Design, JavaScript, responsive design',
                 'pdf' => 'https://karmoundouae2007.gitlab.io/fruityapp/'
             ],
+                  [
+                'atelier' => 'Atelier 2',
+                'name' => 'React ',
+                'description' => 'Création d’une interface calendrier moderne et responsive.',
+                'objectives' => 'Afficher les informations dans une interface organisée et interactive.',
+                'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
+                'skills' => 'UI Design, JavaScript, responsive design',
+                'pdf' => 'https://atelier2-470913.gitlab.io'
+            ],
 
         ]
     ],
