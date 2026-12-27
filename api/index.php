@@ -306,6 +306,16 @@ $modules = [
                 'skills' => 'UI Design, JavaScript, responsive design',
                 'pdf' => 'https://atelier2-470913.gitlab.io'
             ],
+                  [
+                'atelier' => 'Atelier 3',
+                'name' => 'React ',
+                'description' => 'Création d’une interface calendrier moderne et responsive.',
+                'objectives' => 'Afficher les informations dans une interface organisée et interactive.',
+                'technologies' => 'HTML, CSS, JavaScript, Bootstrap',
+                'skills' => 'UI Design, JavaScript, responsive design',
+                'pdf' => 'https://atelier3-10ed24.gitlab.io'
+            ],
+
 
         ]
     ],
