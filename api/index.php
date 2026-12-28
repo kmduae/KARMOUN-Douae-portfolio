@@ -334,7 +334,7 @@ $modules = [
                 'pdf' => 'https://worldquest-ochre.vercel.app'
             ],
             [
-                'atelier' => 'Atelier ',
+                'atelier' => 'Atelier 6',
                 'name' => 'React',
                 'description' => 'WorldQuest : application React qui liste les pays du monde.',
                 'objectives' => 'Utiliser useEffect et Axios, gérer le chargement et la pagination.',
