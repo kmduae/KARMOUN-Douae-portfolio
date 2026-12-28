@@ -324,6 +324,27 @@ $modules = [
                 'skills' => 'useState, useRef, rendu conditionnel, formulaires, déploiement',
                 'pdf' => 'https://atelier4-161ccb.gitlab.io'
             ],
+            [
+                'atelier' => 'Atelier 5',
+                'name' => 'React',
+                'description' => 'WorldQuest : application React qui liste les pays du monde.',
+                'objectives' => 'Utiliser useEffect et Axios, gérer le chargement et la pagination.',
+                'technologies' => 'React, Vite, Axios, Bootstrap, Vercel',
+                'skills' => 'useEffect, appel API, pagination, filtres, déploiement',
+                'pdf' => 'https://worldquest-ochre.vercel.app'
+            ],
+            [
+                'atelier' => 'Atelier ',
+                'name' => 'React',
+                'description' => 'WorldQuest : application React qui liste les pays du monde.',
+                'objectives' => 'Utiliser useEffect et Axios, gérer le chargement et la pagination.',
+                'technologies' => 'React, Vite, Axios, Bootstrap, Vercel',
+                'skills' => 'useEffect, appel API, pagination, filtres, déploiement',
+                'pdf' => 'https://planifytodo-704285.gitlab.io'
+            ],
+
+
+
 
         ]
     ],
