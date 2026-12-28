@@ -315,7 +315,15 @@ $modules = [
                 'skills' => 'UI Design, JavaScript, responsive design',
                 'pdf' => 'https://atelier3-10ed24.gitlab.io'
             ],
-
+            [
+                'atelier' => 'Atelier 4',
+                'name' => 'React',
+                'description' => 'Page de préférences utilisateur avec React.',
+                'objectives' => 'Maîtriser le rendu conditionnel, les radio buttons, le select, les checkboxes et useRef.',
+                'technologies' => 'React, Vite, JavaScript, Bootstrap, GitLab Pages',
+                'skills' => 'useState, useRef, rendu conditionnel, formulaires, déploiement',
+                'pdf' => 'https://atelier4-161ccb.gitlab.io'
+            ],
 
         ]
     ],
